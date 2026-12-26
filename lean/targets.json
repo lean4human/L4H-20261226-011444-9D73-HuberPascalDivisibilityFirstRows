@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "87114c7c26e6dfd145d721e886ca6c87d81769623faafd6969f2135e4b87e1c6",
-      "source": {
-        "revision": "6901dae1975fbc8aa267a3eabe54b14e4361ca32",
-        "path": "README.md",
-        "sha256": "b193e1dfd33024693c453c389e95f460f59a5adaf4c5e384cdb03b3f1aa4b8f7",
-        "authors": [
-          "Felix Huber"
-        ],
-        "locator": "Felix Huber, OEIS A394634, revision fifty six, lines two through five, the nineteen initial terms, least row convention and chain definition.",
-        "prior_credit": "Felix Huber supplied all nineteen row indices and the worked examples in revision fifty four of A394634."
-      },
       "reading": {
         "en": {
           "statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor each $n=1,\\ldots,19$, let $a(n)$ be the least row index $k$ with $H(k)=n$, or $-1$ if there is none. The successive values of $a(n)$ are\n$0,2,5,13,11,23,35,53,119,$  \n$335,287,1439,1559,2639,2519,$  \n$14399,35279,39599,71279$.",
@@ -35,7 +23,43 @@
           "title": "杨辉三角中最长整除链长度从一到十九各自最早出现的行",
           "value": "这张表同时检验每行的最大链长及此前是否出现过相同的最大链长。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first entry is zero and has no earlier row. The final entry corresponds to length nineteen. No monotonicity of the sequence is imposed.",
+        "correspondence": {
+          "conclusion": "Each of the nineteen listed rows has the indicated maximum and every earlier row has a different maximum.",
+          "correspondence": "Each list position uses its index plus one as the requested length. The row at that position must have this exact maximum and every smaller row must fail to have that same maximum. Injectivity removes repeated values, and divisibility along the list is expressed for all ordered pairs by transitivity.",
+          "definitions": "Natural row indices including zero, column indices through the row index, positive lengths and distinct binomial values.",
+          "hypotheses": "Rows start at zero. Lengths start at one. The maximum in an earlier row may exceed $n$ but cannot equal it.",
+          "reviewer": "site-review-w_jGzDmZ0nbhHTdBzFHa9sUe9V7I_SNKP6AuyXeafVg",
+          "scope": "The first entry is zero and has no earlier row. The final entry corresponds to length nineteen. No monotonicity of the sequence is imposed.",
+          "source_statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor each $n=1,\\ldots,19$, let $a(n)$ be the least row index $k$ with $H(k)=n$, or $-1$ if there is none. The successive values of $a(n)$ are\n$0,2,5,13,11,23,35,53,119,$  \n$335,287,1439,1559,2639,2519,$  \n$14399,35279,39599,71279$."
+        },
+        "dependencies": "Natural numbers, binomial coefficients, finite index types, lists, injectivity, order and divisibility.",
+        "domains": "Natural row indices including zero, column indices through the row index, positive lengths and distinct binomial values.",
+        "evidence": {
+          "audit_sha256": "7ce5db61c6871a4043a0a6949e5a8521111227752155389e0e2ab580c96408f7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ee29f8bf4ab13d847ac46ad8e503eb9ab351133e1aeaecaa120946c922ff3280"
+        },
+        "nonvacuity": "Row zero contains one. Row five has the three distinct entries of the first worked example.",
+        "preparer": "site-publication-6901dae1975fbc8aa267a3eabe54b14e4361ca32",
+        "reviewer": "site-review-w_jGzDmZ0nbhHTdBzFHa9sUe9V7I_SNKP6AuyXeafVg",
+        "source_sha256": "b193e1dfd33024693c453c389e95f460f59a5adaf4c5e384cdb03b3f1aa4b8f7",
+        "target_digest": "87114c7c26e6dfd145d721e886ca6c87d81769623faafd6969f2135e4b87e1c6"
+      },
+      "source": {
+        "authors": [
+          "Felix Huber"
+        ],
+        "locator": "Felix Huber, OEIS A394634, revision fifty six, lines two through five, the nineteen initial terms, least row convention and chain definition.",
+        "path": "README.md",
+        "prior_credit": "Felix Huber supplied all nineteen row indices and the worked examples in revision fifty four of A394634.",
+        "revision": "6901dae1975fbc8aa267a3eabe54b14e4361ca32",
+        "sha256": "b193e1dfd33024693c453c389e95f460f59a5adaf4c5e384cdb03b3f1aa4b8f7"
+      },
+      "state": "ready",
+      "target_digest": "87114c7c26e6dfd145d721e886ca6c87d81769623faafd6969f2135e4b87e1c6"
     }
   }
 }

@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-011444-9D73-HuberPascalDivisibilityFirstRows",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "87114c7c26e6dfd145d721e886ca6c87d81769623faafd6969f2135e4b87e1c6",
+      "source": {
+        "revision": "6901dae1975fbc8aa267a3eabe54b14e4361ca32",
+        "path": "README.md",
+        "sha256": "b193e1dfd33024693c453c389e95f460f59a5adaf4c5e384cdb03b3f1aa4b8f7",
+        "authors": [
+          "Felix Huber"
+        ],
+        "locator": "Felix Huber, OEIS A394634, revision fifty six, lines two through five, the nineteen initial terms, least row convention and chain definition.",
+        "prior_credit": "Felix Huber supplied all nineteen row indices and the worked examples in revision fifty four of A394634."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor each $n=1,\\ldots,19$, let $a(n)$ be the least row index $k$ with $H(k)=n$, or $-1$ if there is none. The successive values of $a(n)$ are\n$0,2,5,13,11,23,35,53,119,$  \n$335,287,1439,1559,2639,2519,$  \n$14399,35279,39599,71279$.",
+          "title": "First rows of Pascal’s triangle with each of the first nineteen maximum chain lengths",
+          "value": "The list gives concrete tests for both the maximum in a row and the absence of earlier rows with the same maximum."
+        },
+        "zh": {
+          "statement": "杨辉三角的第 $k$ 行由 $\\binom{k}{j}$ 组成，其中 $k\\ge0$ 且 $0\\le j\\le k$。从同一行选出 $r$ 个互不相同的数值，排成 $x_1\\mid x_2\\mid\\cdots\\mid x_r$，称为长度为 $r$ 的整除链。记第 $k$ 行的最大链长为 $H(k)$。\n\n对 $n=1,\\ldots,19$，令 $a(n)$ 为满足 $H(k)=n$ 的最小行号 $k$，不存在时取 $-1$。这些 $a(n)$ 的值依次为\n$0,2,5,13,11,23,35,53,119,$  \n$335,287,1439,1559,2639,2519,$  \n$14399,35279,39599,71279$。",
+          "title": "杨辉三角中最长整除链长度从一到十九各自最早出现的行",
+          "value": "这张表同时检验每行的最大链长及此前是否出现过相同的最大链长。"
+        }
+      }
+    }
+  }
 }
